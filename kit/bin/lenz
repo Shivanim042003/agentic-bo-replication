@@ -1,0 +1,2 @@
+#!/bin/bash
+exec /users/1/mahad082/abo_replication/env/bin/python /kit/lenz.py "$@"
