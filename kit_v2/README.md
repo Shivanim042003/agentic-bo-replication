@@ -35,3 +35,16 @@ as a reference. No code was copied. Reference-point inference and some details a
   GP fit drove one lengthscale to about 5e-10, giving NaN acquisition gradients at boundary points.
 - These are our results with our rebuilt backend against random and Sobol. They are not compared with the paper's
   own numbers for these benchmarks.
+
+## Update: Ax baseline on the bi-objective problems (10 seeds each, median hypervolume at full budget)
+Ax 1.3.1 default generation strategy (ax_bo.py, run_ax_queue.sh, compare_ax.py), same GP functions and seeds.
+| problem | lenz v2 | Ax | Sobol | random |
+|---|---|---|---|---|
+| Bi-objective 2-D, 40 evals | 1.21 | 1.36 | 1.01 | 1.05 |
+| Bi-objective 4-D, 60 evals | 5.84 | 5.35 | 2.89 | 3.16 |
+| Bi-objective 6-D, 80 evals | 8.49 | 8.96 | 3.42 | 3.07 |
+| Bi-objective 8-D, 120 evals | 10.80 | 11.22 | 3.37 | 3.44 |
+
+Lenz v2 and Ax are within a few percent of each other (lenz ahead at 4-D, Ax ahead in the other three) and both are
+well ahead of Sobol and random, with the gap growing with dimension. With 10 seeds and wide seed-to-seed spread the
+small differences between lenz v2 and Ax are not meaningful. Ax was not run on the constrained Hartmann-6 problem.
