@@ -1,0 +1,10 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "/users/1/mahad082/abo_replication/kit_v2/run_autopilot_new.py", line 75, in <module>
+    main()
+  File "/users/1/mahad082/abo_replication/kit_v2/run_autopilot_new.py", line 60, in main
+    r = cli(state, env, "suggest")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/1/mahad082/abo_replication/kit_v2/run_autopilot_new.py", line 18, in cli
+    raise RuntimeError(j["error"])
+RuntimeError: OptimizationGradientError: 120 elements of the 120 element gradient array `gradf` are NaN. This often indicates numerical issues. Consider using `dtype=torch.double`.
