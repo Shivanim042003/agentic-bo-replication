@@ -47,4 +47,18 @@ Ax 1.3.1 default generation strategy (ax_bo.py, run_ax_queue.sh, compare_ax.py),
 
 Lenz v2 and Ax are within a few percent of each other (lenz ahead at 4-D, Ax ahead in the other three) and both are
 well ahead of Sobol and random, with the gap growing with dimension. With 10 seeds and wide seed-to-seed spread the
-small differences between lenz v2 and Ax are not meaningful. Ax was not run on the constrained Hartmann-6 problem.
+small differences between lenz v2 and Ax are not meaningful.
+
+## Update: Ax on constrained Hartmann-6 (ASSUMED constraint, 10 seeds, median regret, lower is better)
+Ax 1.3.1 default strategy with the outcome constraint c <= 0 (ax_cons.py, compare_ax_cons.py).
+| | @20 | @50 | @100 |
+|---|---|---|---|
+| lenz v2 | 1.006 | 0.009 | 0.005 |
+| Ax | 0.323 | 0.228 | 0.223 |
+| Sobol | 2.046 | 1.790 | 1.269 |
+| random | 2.280 | 1.729 | 1.099 |
+
+Ax is faster early. Lenz v2 reaches regret near 0 in 6 of 10 seeds; Ax in 1 (seed 2, 0.005; seed 9 reaches 0.066).
+Eight Ax seeds and four lenz seeds stop at regret 0.22. Because two different optimizers stall at the same value,
+this is likely a second local optimum of our assumed constrained function (not checked directly). 10 seeds, no
+statistical test.
