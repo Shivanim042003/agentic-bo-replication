@@ -1,0 +1,2 @@
+nohup: ignoring input
+ax_cons_hartmann6 4 final 0.2220458843678741 feasible 94

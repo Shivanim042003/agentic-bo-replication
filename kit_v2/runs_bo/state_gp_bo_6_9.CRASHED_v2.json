@@ -1,0 +1,61 @@
+{
+ "space": {
+  "x0": {
+   "kind": "range",
+   "lower": 0.0,
+   "upper": 1.0
+  },
+  "x1": {
+   "kind": "range",
+   "lower": 0.0,
+   "upper": 1.0
+  },
+  "x2": {
+   "kind": "range",
+   "lower": 0.0,
+   "upper": 1.0
+  },
+  "x3": {
+   "kind": "range",
+   "lower": 0.0,
+   "upper": 1.0
+  },
+  "x4": {
+   "kind": "range",
+   "lower": 0.0,
+   "upper": 1.0
+  },
+  "x5": {
+   "kind": "range",
+   "lower": 0.0,
+   "upper": 1.0
+  }
+ },
+ "objectives": {
+  "f1": "minimize",
+  "f2": "minimize"
+ },
+ "constraints": [],
+ "acqf": "noisy_logei",
+ "bounds": {},
+ "trials": [
+  {
+   "id": 0,
+   "config": {
+    "x0": 0.986493,
+    "x1": 0.332577,
+    "x2": 0.142357,
+    "x3": 0.445936,
+    "x4": 0.134233,
+    "x5": 0.520962
+   },
+   "metrics": {
+    "f1": 1.2750401940172231,
+    "f2": -0.044602239121617177
+   },
+   "status": "observed",
+   "t": 1797219431.346914
+  }
+ ],
+ "created": 1797219426.9525356
+}

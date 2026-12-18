@@ -1,0 +1,2 @@
+first_attempt_failed: 120 elements of the 120 element gradient array `gradf` are NaN. This often indicates numerical issues. Consider using `dtype=torch.double`.
+ls_min_retry_ok: 

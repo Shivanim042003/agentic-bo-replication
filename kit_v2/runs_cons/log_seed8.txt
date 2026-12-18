@@ -1,0 +1,2 @@
+nohup: ignoring input
+cons_hartmann6 8 final 0.0005736413508521387

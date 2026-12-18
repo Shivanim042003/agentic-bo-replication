@@ -1,0 +1,2 @@
+nohup: ignoring input
+gp_bo6 0 final 5.309838154726503

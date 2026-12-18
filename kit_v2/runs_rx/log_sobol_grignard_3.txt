@@ -1,0 +1,1 @@
+sobol grignard 3 final regret 79.432
